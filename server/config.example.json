@@ -1,0 +1,57 @@
+{
+  "threshold": 70,
+  "minBudgetFixed": 80,
+  "maxAgeMinutes": 0,
+  "ntfy": {
+    "enabled": true,
+    "server": "https://ntfy.sh",
+    "topic": "CHANGE-ME-to-something-random-abc123"
+  },
+  "claude": {
+    "enabled": true,
+    "command": "claude",
+    "timeoutSeconds": 90
+  },
+  "scoring": {
+    "strongKeywords": [
+      "local business website",
+      "local seo",
+      "google business profile",
+      "gbp",
+      "website redesign",
+      "wordpress website",
+      "small business website"
+    ],
+    "niceKeywords": [
+      "website",
+      "web design",
+      "web developer",
+      "wordpress",
+      "landing page",
+      "webflow",
+      "shopify",
+      "wix",
+      "html",
+      "css",
+      "redesign",
+      "one page",
+      "map pack",
+      "citations",
+      "elementor",
+      "squarespace",
+      "responsive"
+    ],
+    "redFlags": [
+      "lowest bid",
+      "cheapest",
+      "revenue share",
+      "commission only",
+      "unpaid",
+      "no budget",
+      "crypto",
+      "data entry",
+      "academic writing",
+      "must start immediately within"
+    ]
+  }
+}

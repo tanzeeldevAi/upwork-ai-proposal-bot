@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Radar",
+  "version": "1.0.0",
+  "description": "Watches your Upwork searches, scores fresh jobs, and drafts proposals via Claude. Notify + review only, never auto-submits.",
+  "permissions": ["storage", "alarms", "notifications", "sidePanel", "tabs"],
+  "host_permissions": ["https://www.upwork.com/*", "http://localhost:3000/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.upwork.com/nx/search/jobs*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": { "128": "icon128.png" },
+  "action": {
+    "default_title": "Upwork Radar (open side panel)",
+    "default_icon": { "128": "icon128.png" }
+  },
+  "side_panel": { "default_path": "sidepanel.html" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "upwork-radar-helper",
+  "version": "1.0.0",
+  "description": "Local scoring + proposal-drafting + mobile-push helper for the Upwork Radar extension.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

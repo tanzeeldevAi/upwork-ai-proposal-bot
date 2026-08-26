@@ -1,0 +1,18 @@
+# SECRETS / PERSONAL - never commit.
+# config.json holds your private ntfy topic (anyone with it gets your alerts).
+# proof-pack.md holds your real client results and rates.
+server/config.json
+server/proof-pack.md
+.env
+*.key
+
+# runtime
+node_modules/
+*.log
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

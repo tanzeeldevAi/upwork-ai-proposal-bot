@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="sidepanel.css" />
+    <title>Upwork Radar</title>
+  </head>
+  <body>
+    <header>
+      <h1>Upwork Radar</h1>
+      <div id="status" class="status off">Stopped</div>
+    </header>
+
+    <div class="controls">
+      <button id="startBtn" class="primary">Start watching</button>
+      <button id="stopBtn">Stop</button>
+      <button id="settingsToggle" class="ghost">Settings</button>
+    </div>
+
+    <section id="settings" class="settings hidden">
+      <label>Searches (one URL per line)</label>
+      <textarea id="searches" rows="6" spellcheck="false"></textarea>
+      <label>Poll every (seconds)</label>
+      <input id="pollSeconds" type="number" min="30" step="5" />
+      <button id="saveSettings" class="primary">Save</button>
+      <p class="hint">
+        The helper server (localhost:3000) handles scoring, drafting and your
+        phone alerts. Edit its config.json for keywords, threshold and ntfy.
+      </p>
+    </section>
+
+    <div class="filters">
+      <label><input type="checkbox" id="onlyPass" checked /> Only good fits</label>
+      <span id="count"></span>
+    </div>
+
+    <main id="jobs"></main>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
